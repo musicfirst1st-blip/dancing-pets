@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 강아지 몸통 -->
+  <ellipse cx="100" cy="120" rx="40" ry="50" fill="#F4A460" stroke="#8B4513" stroke-width="2"/>
+
+  <!-- 강아지 머리 -->
+  <circle cx="100" cy="70" r="35" fill="#F4A460" stroke="#8B4513" stroke-width="2"/>
+
+  <!-- 왼쪽 귀 -->
+  <ellipse cx="75" cy="50" rx="15" ry="25" fill="#D2691E" stroke="#8B4513" stroke-width="2" transform="rotate(-30 75 50)"/>
+
+  <!-- 오른쪽 귀 -->
+  <ellipse cx="125" cy="50" rx="15" ry="25" fill="#D2691E" stroke="#8B4513" stroke-width="2" transform="rotate(30 125 50)"/>
+
+  <!-- 왼쪽 눈 -->
+  <circle cx="88" cy="65" r="5" fill="#000"/>
+  <circle cx="90" cy="63" r="2" fill="#FFF"/>
+
+  <!-- 오른쪽 눈 -->
+  <circle cx="112" cy="65" r="5" fill="#000"/>
+  <circle cx="114" cy="63" r="2" fill="#FFF"/>
+
+  <!-- 코 -->
+  <ellipse cx="100" cy="80" rx="6" ry="5" fill="#000"/>
+
+  <!-- 입 -->
+  <path d="M 100 80 Q 95 85 90 83" stroke="#000" stroke-width="2" fill="none"/>
+  <path d="M 100 80 Q 105 85 110 83" stroke="#000" stroke-width="2" fill="none"/>
+
+  <!-- 앞 왼쪽 다리 -->
+  <rect x="75" y="150" width="12" height="40" rx="6" fill="#F4A460" stroke="#8B4513" stroke-width="2"/>
+
+  <!-- 앞 오른쪽 다리 -->
+  <rect x="113" y="150" width="12" height="40" rx="6" fill="#F4A460" stroke="#8B4513" stroke-width="2"/>
+
+  <!-- 뒤 왼쪽 다리 -->
+  <rect x="60" y="145" width="12" height="35" rx="6" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+
+  <!-- 뒤 오른쪽 다리 -->
+  <rect x="128" y="145" width="12" height="35" rx="6" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+
+  <!-- 꼬리 (애니메이션용 ID 추가) -->
+  <g id="tail" transform-origin="130 115">
+    <path d="M 130 115 Q 145 105 155 95 Q 160 90 158 85" stroke="#F4A460" stroke-width="10" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- 발 패드 -->
+  <ellipse cx="81" cy="188" rx="6" ry="4" fill="#8B4513"/>
+  <ellipse cx="119" cy="188" rx="6" ry="4" fill="#8B4513"/>
+  <ellipse cx="66" cy="178" rx="6" ry="4" fill="#8B4513"/>
+  <ellipse cx="134" cy="178" rx="6" ry="4" fill="#8B4513"/>
+</svg>
