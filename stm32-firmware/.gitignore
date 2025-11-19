@@ -1,0 +1,27 @@
+# Build directories
+build/
+Debug/
+Release/
+
+# Object files
+*.o
+*.d
+*.lst
+*.su
+*.map
+
+# Binary files
+*.bin
+*.hex
+*.elf
+
+# IDE specific files
+.settings/
+.cproject
+.project
+.metadata/
+
+# Editor backup files
+*~
+*.bak
+*.swp
